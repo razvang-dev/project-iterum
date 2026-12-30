@@ -1,0 +1,36 @@
+# Signing: never commit
+*.jks
+*.keystore
+*.p12
+*.pfx
+keystore.properties
+signing.properties
+.env
+
+# Nokia firmware, phone states and games: never commit
+/android/assets/*
+!/android/assets/PUT_FIRMWARE_HERE.txt
+/firmware/
+/rom/
+/core/firmware/
+/core/rom/
+*.phone
+*.iflash
+*.iflash.clock
+[Rr][Hh]29[0-9][0-9].*
+[Rr][Hh]47_[0-9]*.*
+[Nn][Ee][Mm]4[0-9][0-9].*
+E[0-9]*.USB
+*.img
+*.mmc
+
+# Builds
+*.apk
+*.aab
+*.idsig
+/android/libs/
+/core/bin/
+/core/build/
+/core/build-win/
+__pycache__/
+*.pyc

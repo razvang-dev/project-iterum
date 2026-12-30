@@ -1,0 +1,50 @@
+package org.iterum.ngage;
+
+/** Networks to visit: country, the name the phone itself shows, and the code. */
+final class Networks {
+    static final String[][] ALL = {
+        {"Argentina", "PERSONAL", "722 34"},
+        {"Argentina", "UNIFON", "722 07"},
+        {"Austria", "3 AT", "232 05"},
+        {"Austria", "A tele.ring", "232 07"},
+        {"Austria", "A1", "232 01"},
+        {"Austria", "T-Mobile A", "232 03"},
+        {"Brazil", "Oi", "724 05"},
+        {"Brazil", "TIM BRASIL", "724 02"},
+        {"Czech Republic", "EUROTEL - CZ", "230 02"},
+        {"Czech Republic", "T-Mobile CZ", "230 01"},
+        {"Denmark", "SONOFON", "238 02"},
+        {"Denmark", "TDC MOBIL", "238 01"},
+        {"Denmark", "TELIA DK", "238 20"},
+        {"Egypt", "MobiNiL", "602 01"},
+        {"Germany", "T-Mobile D", "262 01"},
+        {"Germany", "o2 - de", "262 07"},
+        {"Ireland", "O2 - IRL", "272 02"},
+        {"Ireland", "vodafone IE", "272 01"},
+        {"Italy", "3 ITA", "222 99"},
+        {"Italy", "I BLU", "222 98"},
+        {"Italy", "I WIND", "222 88"},
+        {"Italy", "TIM", "222 01"},
+        {"Italy", "vodafone IT", "222 10"},
+        {"Mexico", "TELCEL GSM", "334 05"},
+        {"Netherlands", "O2 - NL", "204 08"},
+        {"Netherlands", "vodafone NL", "204 04"},
+        {"Peru", "TIM PERU", "716 10"},
+        {"Romania", "CONNEX", "226 01"},
+        {"Romania", "Cosmorom", "226 05"},
+        {"Romania", "RO ORANGE", "226 10"},
+        {"South Africa", "Cell C", "655 07"},
+        {"South Africa", "MTN", "655 10"},
+        {"South Africa", "VodaCom", "655 01"},
+        {"Sweden", "TELIA", "240 01"},
+        {"Switzerland", "Orange CH", "228 03"},
+        {"Switzerland", "sunrise", "228 02"},
+        {"United Kingdom", "3 UK", "234 20"},
+        {"United Kingdom", "O2 - UK", "234 10"},
+        {"United Kingdom", "Orange", "234 33"},
+        {"United Kingdom", "T-Mobile UK", "234 30"},
+        {"United Kingdom", "vodafone UK", "234 15"},
+        {"United States", "Cingular", "310 410"}};
+    static String name(String code) { for (String[] n : ALL) if (n[2].equals(code)) return n[1] + ", " + n[0]; return "ITERUM"; }
+    private Networks() { }
+}

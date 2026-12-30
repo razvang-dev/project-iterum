@@ -1,0 +1,50 @@
+{
+  "target": "IterumStorage",
+  "uid1": "0x10000079",
+  "uid2": "0x100039CE",
+  "uid3": "0x0F172101",
+  "sources": [
+    "src/*.cpp"
+  ],
+  "libraries": [
+    "euser",
+    "apparc",
+    "cone",
+    "eikcore",
+    "avkon",
+    "ws32",
+    "efsrv"
+  ],
+  "resources": [
+    {
+      "source": "res/hello.rss",
+      "output": "IterumStorage.rsc",
+      "header": "IterumStorage.rsg"
+    },
+    {
+      "source": "res/HelloNgage_caption.rss",
+      "output": "IterumStorage_caption.rsc"
+    }
+  ],
+  "aif": {
+    "caption": "ITERUM Storage",
+    "bitmaps": [
+      {
+        "mode": "c24",
+        "path": "res/icon42x29.bmp"
+      },
+      {
+        "mode": "1",
+        "path": "res/icon42x29_mask.bmp"
+      },
+      {
+        "mode": "c24",
+        "path": "res/icon44x44.bmp"
+      },
+      {
+        "mode": "1",
+        "path": "res/icon44x44_mask.bmp"
+      }
+    ]
+  }
+}

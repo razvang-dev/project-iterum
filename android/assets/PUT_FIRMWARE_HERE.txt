@@ -1,0 +1,2 @@
+Nokia firmware is not included. Run ../get_firmware.sh with a folder of your own firmware files.
+Do not commit or share what it puts here.

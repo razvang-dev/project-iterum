@@ -1,0 +1,15 @@
+<resources>
+    <style name="Phone" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/icon</item>
+        <item name="android:statusBarColor">@color/icon</item>
+        <item name="android:navigationBarColor">@color/icon</item>
+        <item name="android:colorAccent">#f5b659</item>
+        <item name="android:alertDialogTheme">@style/Box</item>
+    </style>
+    <style name="Box" parent="@android:style/Theme.Material.Dialog.Alert">
+        <item name="android:windowBackground">@drawable/dialog</item>
+        <item name="android:colorAccent">#f5b659</item>
+        <item name="android:textColorPrimary">#f3f1eb</item>
+        <item name="android:textColorAlertDialogListItem">#f3f1eb</item>
+    </style>
+</resources>

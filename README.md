@@ -4,8 +4,6 @@ Low-level Nokia N-Gage emulator for Windows, Linux and Android. In development s
 
 Developed by RazvanG · [github.com/razvang-dev](https://github.com/razvang-dev)
 
-**[Download for Windows and Linux](https://github.com/razvang-dev/project-iterum/releases/latest)** · Nokia firmware is required and not included
-
 ## About
 
 Project ITERUM is a low-level emulation system for the Nokia N-Gage, developed with one goal: proper, accurate emulation of the original games through faithful reproduction of the original hardware.

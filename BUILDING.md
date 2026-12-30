@@ -7,37 +7,55 @@
 
 All versions are built from the same core.
 
-## Building the APK (Linux)
+## Building the Android app
 
-You need a JDK (11 or later), `zip` and `unzip`, the Android SDK with platform 34 and
-build-tools 34.0.0, and Android NDK r26d.
+No APK is provided, because it would contain Nokia's firmware. You build your own with your own firmware files.
+The scripts need Linux. On Windows, use [WSL](https://learn.microsoft.com/windows/wsl/install) with Ubuntu.
 
+### 1. Install the tools
+
+You need `git`, `zip`, `unzip`, a full JDK (11 or later) and Google's
+[Android command-line tools](https://developer.android.com/studio#command-line-tools-only). Then install the Android
+packages and tell the scripts where they are:
+
+    sdkmanager "platforms;android-34" "build-tools;34.0.0" "ndk;26.3.11579264"
     export ANDROID_HOME=/path/to/sdk
-    export ANDROID_NDK=/path/to/android-ndk-r26d
-    cd android
-    ./get_firmware.sh /path/to/your/firmware
-    ./make_apk.sh ITERUM.apk
+    export ANDROID_NDK=$ANDROID_HOME/ndk/26.3.11579264
 
-Set up a signing key first, see [The signing key](#the-signing-key).
+### 2. Make a signing key
 
-**Nokia's firmware is not included**, and the app does not start a phone without it. `get_firmware.sh` copies these
-files from a folder of yours into `android/assets/`:
+You do this once. Android only installs signed apps, and ITERUM's own key is private.
+
+    keytool -genkeypair -keystore ~/iterum-dev.keystore -alias iterum -keyalg RSA -keysize 2048 -validity 10000
+    export ITERUM_KEYSTORE=~/iterum-dev.keystore
+    read -rs ITERUM_KEYSTORE_PASS && export ITERUM_KEYSTORE_PASS
+
+The last line waits for you to type the password of the key and press Enter. Keep a backup of the key: an app signed
+with a different one cannot install over yours, and uninstalling deletes its data. Never commit a key or its password.
+
+### 3. Add your firmware
+
+Put these files in one folder:
 
 | Phone | Files |
 | --- | --- |
 | N-Gage QD (RH-29) 4.10 | `RH2941.0C1`, `RH2941.026` |
 | N-Gage (NEM-4) 4.03 | `nem440.3c1`, `nem440.ppm`, `E403A400H450.USB` |
 
-The APK you build contains that firmware, so do not publish it.
+Then copy them into the app:
 
-**Version numbers:** all platforms always have the same one, also when only one of them changes. Raise it in
-`AndroidManifest.xml`, `core/tools/iterum_launcher.py` and `core/src/windows/iterum.manifest`, and begin a change that
-concerns a single platform with "Android only:", "Windows only:" or "Linux only:" in every changelog.
+    git clone https://github.com/razvang-dev/project-iterum
+    cd project-iterum/android
+    ./get_firmware.sh /path/to/your/firmware
 
-For a new version, raise `versionCode` and `versionName` in `android/app/AndroidManifest.xml` and add its
-changes at the top of `CHANGES` in `MainActivity.java`. Then, in `android/`:
+The script tells you if a file is missing.
 
-    python3 readme.py ../core/THIRD-PARTY-NOTICES.md     # writes README.md with that version and changelog
+### 4. Build and install
+
+    ./make_apk.sh ITERUM.apk
+
+Copy `ITERUM.apk` to a 64-bit ARM phone with Android 8.0 or later and open it to install. The first start can take
+longer than later ones. The APK contains your firmware, so do not share it.
 
 ### Rebuilding only the Java part
 
@@ -53,7 +71,7 @@ v0.51 was built with platform 34 and build-tools 34.0.0. Platform 35 works too, 
     export ANDROID_PLATFORM=android-35
     export BUILD_TOOLS="$ANDROID_HOME/build-tools/35.0.0"
 
-A full JDK is recommended. If only the Java compiler module is present, build.sh uses it with Java 11 source/target version; the APK is still compiled against the chosen Android platform JAR. It is signed with the key you set.
+A full JDK is recommended. If only the Java compiler module is present, build.sh uses it with Java 11 source/target version; the APK is still compiled against the chosen Android platform JAR. It is signed with your key.
 
 To test the speaker filter without an Android device, from `android/`:
 
@@ -113,13 +131,13 @@ developer settings are in `core/TECHNICAL.md`.
 
 The launcher uses the program in `build/` or `build-win/`. Finished programs are not in this repository.
 
-## The signing key
+## Releasing a new version
 
-The project's signing key is private and not in this repository. Use your own:
+**Version numbers:** all platforms always have the same one, also when only one of them changes. Raise it in
+`AndroidManifest.xml`, `core/tools/iterum_launcher.py` and `core/src/windows/iterum.manifest`, and begin a change that
+concerns a single platform with "Android only:", "Windows only:" or "Linux only:" in every changelog.
 
-    keytool -genkeypair -keystore ~/iterum-dev.keystore -alias iterum -keyalg RSA -keysize 2048 -validity 10000
-    export ITERUM_KEYSTORE=~/iterum-dev.keystore
-    read -rs ITERUM_KEYSTORE_PASS && export ITERUM_KEYSTORE_PASS
+For a new version, raise `versionCode` and `versionName` in `android/app/AndroidManifest.xml` and add its
+changes at the top of `CHANGES` in `MainActivity.java`. Then, in `android/`:
 
-An app signed with a different key cannot install over an existing ITERUM; uninstall that one first,
-which deletes its data. Never commit a signing key or its password.
+    python3 readme.py ../core/THIRD-PARTY-NOTICES.md     # writes README.md with that version and changelog

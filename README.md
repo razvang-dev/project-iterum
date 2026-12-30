@@ -1,6 +1,6 @@
 # Project ITERUM: N-Gage Once More
 
-A Nokia N-Gage emulator for Windows, Linux and Android.
+Low-level Nokia N-Gage emulator for Windows, Linux and Android. In development since October 2026.
 
 Developed by RazvanG · [github.com/razvang-dev](https://github.com/razvang-dev)
 

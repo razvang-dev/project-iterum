@@ -1,0 +1,17 @@
+M9.11 baseline preservation and release inspection
+Original files retained byte-for-byte: 60
+Original files intentionally changed:
+CHANGELOG.md
+README.md
+bin/iterum-linux-x86_64
+src/board_bus.cpp
+src/cpu.cpp
+src/cpu.hpp
+src/main.cpp
+tests/cpu_test.cpp
+tools/drive.py
+Original files removed: none
+Native board bus logic, MMC identity and recovery, card utilities, firmware import/decode, audio, LCD, network, Bluetooth, SIM, keypad, state files and license remain unchanged.
+board_bus.cpp differs only in clock-domain documentation.
+All five preformatted MMC sizes verified separately.
+Native executable SHA-256: 27b0fad5b6ece186ed4c2a20a21538450c46375330a5041c141ada2ed715d33e

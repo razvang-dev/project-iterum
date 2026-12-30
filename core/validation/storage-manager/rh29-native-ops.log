@@ -1,0 +1,12 @@
+rh29 ['STORAGE READY']
+volume C:\ (4191232, 3739596) root [Entry(name='Nokia', attr=16, size=168), Entry(name='System', attr=16, size=232)]
+volume E:\ (8289792, 8272384) root [Entry(name='IterumSetup', attr=16, size=0), Entry(name='System', attr=16, size=0)]
+C multi-chunk write and read OK
+C to E copy OK
+existing destination preserved
+rename and E to C move OK
+delete OK
+clock before 2005-03-05 04:23:07
+set test clock 2024-03-08 12:34:56
+PC sync 2026-12-27 07:51:05 host clock 2026-12-27 07:51:06.000075
+PASS native file operations and clock sync

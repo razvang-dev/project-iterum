@@ -1,0 +1,3 @@
+bin/iterum-linux-x86_64: ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, BuildID[sha1]=7dc00911ea67fd782858e024937883caf55c2b7c, for GNU/Linux 3.2.0, not stripped
+e6c21fead2bace7eed1e333be4423c71af917beb3678300f54dc6da4ff5e34ac  bin/iterum-linux-x86_64
+Fresh Linux x86-64 native build; main ARM920T interpreter retained. No Windows binary included.

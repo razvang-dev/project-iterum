@@ -1,0 +1,9 @@
+Base: Project_ITERUM_N-Gage_Once_More_M9.13.zip
+Supplied integration reference: ngage-emu-main-2(1).zip, commit 5eb869a37f83754ae033ccd4e91c8ff42ea06ec5.
+Build: Linux x86-64, C99/C++17, -O3, -Werror, optional OpenSSL SHA-1 support.
+909 core checks, 122 ECP/MMC identity checks, 836 DSP checks, 169 companion checks: 2036 total.
+The 169 companion checks include 400 deterministic randomized JIT/interpreter comparison programs, counted as one aggregate check.
+38 extra native core checks beyond M9.13 exercise the new paths.
+Five blank FAT16 images were created and parsed successfully.
+No firmware or retail game input was supplied to this checkpoint: no boot, in-OS Format, radio/BT pairing, GPRS application, or game test.
+M9.13 evidence is retained as historical data, not rerun.

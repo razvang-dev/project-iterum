@@ -1,0 +1,267 @@
+{
+ "_comment": "Operator code->name list for the ITERUM roaming picker (GUI dropdown). Names are taken verbatim from the N-Gage firmware's own operator list, so the dropdown matches what the phone displays. Codes are standard MCC/MNC assignments. At run time the phone is the source of truth: set ITERUM_ROAMING to a code (e.g. '226 01') and the phone shows its own name ('CONNEX'). Extendable; the firmware's full ~494-name table is not all mapped here.",
+ "home": {
+  "code": "001 01",
+  "name": "ITERUM"
+ },
+ "networks": [
+  {
+   "code": "001 01",
+   "mcc": "001",
+   "mnc": "01",
+   "name": "ITERUM"
+  },
+  {
+   "code": "204 04",
+   "mcc": "204",
+   "mnc": "04",
+   "name": "vodafone NL"
+  },
+  {
+   "code": "204 08",
+   "mcc": "204",
+   "mnc": "08",
+   "name": "O2 - NL"
+  },
+  {
+   "code": "222 01",
+   "mcc": "222",
+   "mnc": "01",
+   "name": "TIM"
+  },
+  {
+   "code": "222 10",
+   "mcc": "222",
+   "mnc": "10",
+   "name": "vodafone IT"
+  },
+  {
+   "code": "222 88",
+   "mcc": "222",
+   "mnc": "88",
+   "name": "I WIND"
+  },
+  {
+   "code": "222 98",
+   "mcc": "222",
+   "mnc": "98",
+   "name": "I BLU"
+  },
+  {
+   "code": "222 99",
+   "mcc": "222",
+   "mnc": "99",
+   "name": "3 ITA"
+  },
+  {
+   "code": "226 01",
+   "mcc": "226",
+   "mnc": "01",
+   "name": "CONNEX"
+  },
+  {
+   "code": "226 05",
+   "mcc": "226",
+   "mnc": "05",
+   "name": "Cosmorom"
+  },
+  {
+   "code": "226 10",
+   "mcc": "226",
+   "mnc": "10",
+   "name": "RO ORANGE"
+  },
+  {
+   "code": "228 02",
+   "mcc": "228",
+   "mnc": "02",
+   "name": "sunrise"
+  },
+  {
+   "code": "228 03",
+   "mcc": "228",
+   "mnc": "03",
+   "name": "Orange CH"
+  },
+  {
+   "code": "230 01",
+   "mcc": "230",
+   "mnc": "01",
+   "name": "T-Mobile CZ"
+  },
+  {
+   "code": "230 02",
+   "mcc": "230",
+   "mnc": "02",
+   "name": "EUROTEL - CZ"
+  },
+  {
+   "code": "232 01",
+   "mcc": "232",
+   "mnc": "01",
+   "name": "A1"
+  },
+  {
+   "code": "232 03",
+   "mcc": "232",
+   "mnc": "03",
+   "name": "T-Mobile A"
+  },
+  {
+   "code": "232 05",
+   "mcc": "232",
+   "mnc": "05",
+   "name": "3 AT"
+  },
+  {
+   "code": "232 07",
+   "mcc": "232",
+   "mnc": "07",
+   "name": "A tele.ring"
+  },
+  {
+   "code": "234 10",
+   "mcc": "234",
+   "mnc": "10",
+   "name": "O2 - UK"
+  },
+  {
+   "code": "234 15",
+   "mcc": "234",
+   "mnc": "15",
+   "name": "vodafone UK"
+  },
+  {
+   "code": "234 20",
+   "mcc": "234",
+   "mnc": "20",
+   "name": "3 UK"
+  },
+  {
+   "code": "234 30",
+   "mcc": "234",
+   "mnc": "30",
+   "name": "T-Mobile UK"
+  },
+  {
+   "code": "234 33",
+   "mcc": "234",
+   "mnc": "33",
+   "name": "Orange"
+  },
+  {
+   "code": "238 01",
+   "mcc": "238",
+   "mnc": "01",
+   "name": "TDC MOBIL"
+  },
+  {
+   "code": "238 02",
+   "mcc": "238",
+   "mnc": "02",
+   "name": "SONOFON"
+  },
+  {
+   "code": "238 20",
+   "mcc": "238",
+   "mnc": "20",
+   "name": "TELIA DK"
+  },
+  {
+   "code": "240 01",
+   "mcc": "240",
+   "mnc": "01",
+   "name": "TELIA"
+  },
+  {
+   "code": "262 01",
+   "mcc": "262",
+   "mnc": "01",
+   "name": "T-Mobile D"
+  },
+  {
+   "code": "262 07",
+   "mcc": "262",
+   "mnc": "07",
+   "name": "o2 - de"
+  },
+  {
+   "code": "272 01",
+   "mcc": "272",
+   "mnc": "01",
+   "name": "vodafone IE"
+  },
+  {
+   "code": "272 02",
+   "mcc": "272",
+   "mnc": "02",
+   "name": "O2 - IRL"
+  },
+  {
+   "code": "310 410",
+   "mcc": "310",
+   "mnc": "410",
+   "name": "Cingular"
+  },
+  {
+   "code": "334 05",
+   "mcc": "334",
+   "mnc": "05",
+   "name": "TELCEL GSM"
+  },
+  {
+   "code": "602 01",
+   "mcc": "602",
+   "mnc": "01",
+   "name": "MobiNiL"
+  },
+  {
+   "code": "655 01",
+   "mcc": "655",
+   "mnc": "01",
+   "name": "VodaCom"
+  },
+  {
+   "code": "655 07",
+   "mcc": "655",
+   "mnc": "07",
+   "name": "Cell C"
+  },
+  {
+   "code": "655 10",
+   "mcc": "655",
+   "mnc": "10",
+   "name": "MTN"
+  },
+  {
+   "code": "716 10",
+   "mcc": "716",
+   "mnc": "10",
+   "name": "TIM PERU"
+  },
+  {
+   "code": "722 07",
+   "mcc": "722",
+   "mnc": "07",
+   "name": "UNIFON"
+  },
+  {
+   "code": "722 34",
+   "mcc": "722",
+   "mnc": "34",
+   "name": "PERSONAL"
+  },
+  {
+   "code": "724 02",
+   "mcc": "724",
+   "mnc": "02",
+   "name": "TIM BRASIL"
+  },
+  {
+   "code": "724 05",
+   "mcc": "724",
+   "mnc": "05",
+   "name": "Oi"
+  }
+ ]
+}

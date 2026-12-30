@@ -1,0 +1,12 @@
+Baseline: Project ITERUM v0.19. Changes are limited to handset profile selection,
+flash-state and UEM RTC persistence, RTC hardware transactions, related regression
+tests and documentation. Main CPU interpretation and timing engine, MMC CID,
+ECP identity calculation, ordinary-card identity recovery and card image
+implementation are unchanged. All ten board-specific native MMC templates
+are retained byte for byte. Main CPU JIT remains deferred.
+501bf4f4258c7affb6d691b26e18c921485a8cb3fa5931345c233b170b769bff  src/cpu.cpp
+7963e0d7723c8e90455412c4b61ab940cb075ccc0b431244a24b37f679cafe35  src/timing.cpp
+54092534b19a8f33a25b03d5e43f68a2516f12cea1130fa568c66041f2938ab8  src/memory_card.cpp
+84d8e7c631ff32610e62372214fdfcd59c16d70009782ccde8278dcd1b81f262  src/ecp_identity.cpp
+f53713ae63eb1ca7d235b3ec3da2a2bd3a3bd152f4fea2d79065d0757db98ed9  src/mmc_identity.cpp
+f1b4b6a3a2464647740fae807a08b6c981e56b85cb6c0e1ce423aef880828abd  src/mmc_recovery.cpp

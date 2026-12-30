@@ -1,0 +1,14 @@
+M9.12 baseline preservation and release inspection
+M9.11 files retained byte-for-byte: 66
+M9.11 files intentionally changed:
+CHANGELOG.md
+Makefile
+README.md
+bin/iterum-linux-x86_64
+src/main.cpp
+tests/cpu_test.cpp
+New implementation: src/imei.hpp
+Removed src/main.cpp.orig, an unintended patch backup not present in M9.10.
+All M9.11 board, CPU/OC, RAM, automatic CID/MMC, display, audio, virtual SIM, and state-file implementations retained.
+Build passed 939 regression checks and 10 additional IMEI CLI checks.
+Native executable SHA-256: 989169932b5bcac6d9a687859189edef28c6e2ff27a62f53cebc3e9ab7c53ad8

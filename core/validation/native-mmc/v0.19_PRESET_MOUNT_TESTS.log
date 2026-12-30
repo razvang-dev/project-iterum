@@ -1,0 +1,30 @@
+/tmp/tmp8m9st8yz/nem4-128.img: 128 MiB, nem4 native Nokia-format capture, exact SHA-256 verified
+nem4-128 ro: accepted, exact size and SHA-256, CARD ID: ordinary synthetic CID (no ECP file set)
+nem4-128 rw: accepted, exact size and SHA-256, CARD ID: ordinary synthetic CID (no ECP file set)
+/tmp/tmp8m9st8yz/nem4-16.img: 16 MiB, nem4 native Nokia-format capture, exact SHA-256 verified
+nem4-16 ro: accepted, exact size and SHA-256, CARD ID: ordinary synthetic CID (no ECP file set)
+nem4-16 rw: accepted, exact size and SHA-256, CARD ID: ordinary synthetic CID (no ECP file set)
+/tmp/tmp8m9st8yz/nem4-32.img: 32 MiB, nem4 native Nokia-format capture, exact SHA-256 verified
+nem4-32 ro: accepted, exact size and SHA-256, CARD ID: ordinary synthetic CID (no ECP file set)
+nem4-32 rw: accepted, exact size and SHA-256, CARD ID: ordinary synthetic CID (no ECP file set)
+/tmp/tmp8m9st8yz/nem4-64.img: 64 MiB, nem4 native Nokia-format capture, exact SHA-256 verified
+nem4-64 ro: accepted, exact size and SHA-256, CARD ID: ordinary synthetic CID (no ECP file set)
+nem4-64 rw: accepted, exact size and SHA-256, CARD ID: ordinary synthetic CID (no ECP file set)
+/tmp/tmp8m9st8yz/nem4-8.img: 8 MiB, nem4 native Nokia-format capture, exact SHA-256 verified
+nem4-8 ro: accepted, exact size and SHA-256, CARD ID: ordinary synthetic CID (no ECP file set)
+nem4-8 rw: accepted, exact size and SHA-256, CARD ID: ordinary synthetic CID (no ECP file set)
+/tmp/tmp8m9st8yz/rh29-128.img: 128 MiB, rh29 native Nokia-format capture, exact SHA-256 verified
+rh29-128 ro: accepted, exact size and SHA-256, CARD ID: ordinary synthetic CID (no ECP file set)
+rh29-128 rw: accepted, exact size and SHA-256, CARD ID: ordinary synthetic CID (no ECP file set)
+/tmp/tmp8m9st8yz/rh29-16.img: 16 MiB, rh29 native Nokia-format capture, exact SHA-256 verified
+rh29-16 ro: accepted, exact size and SHA-256, CARD ID: ordinary synthetic CID (no ECP file set)
+rh29-16 rw: accepted, exact size and SHA-256, CARD ID: ordinary synthetic CID (no ECP file set)
+/tmp/tmp8m9st8yz/rh29-32.img: 32 MiB, rh29 native Nokia-format capture, exact SHA-256 verified
+rh29-32 ro: accepted, exact size and SHA-256, CARD ID: ordinary synthetic CID (no ECP file set)
+rh29-32 rw: accepted, exact size and SHA-256, CARD ID: ordinary synthetic CID (no ECP file set)
+/tmp/tmp8m9st8yz/rh29-64.img: 64 MiB, rh29 native Nokia-format capture, exact SHA-256 verified
+rh29-64 ro: accepted, exact size and SHA-256, CARD ID: ordinary synthetic CID (no ECP file set)
+rh29-64 rw: accepted, exact size and SHA-256, CARD ID: ordinary synthetic CID (no ECP file set)
+/tmp/tmp8m9st8yz/rh29-8.img: 8 MiB, rh29 native Nokia-format capture, exact SHA-256 verified
+rh29-8 ro: accepted, exact size and SHA-256, CARD ID: ordinary synthetic CID (no ECP file set)
+rh29-8 rw: accepted, exact size and SHA-256, CARD ID: ordinary synthetic CID (no ECP file set)

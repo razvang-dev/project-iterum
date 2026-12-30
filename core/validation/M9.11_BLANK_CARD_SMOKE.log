@@ -1,0 +1,5 @@
+8 MiB: exact capacity, FAT16 boot sector, empty directory PASS
+16 MiB: exact capacity, FAT16 boot sector, empty directory PASS
+32 MiB: exact capacity, FAT16 boot sector, empty directory PASS
+64 MiB: exact capacity, FAT16 boot sector, empty directory PASS
+128 MiB: exact capacity, FAT16 boot sector, empty directory PASS

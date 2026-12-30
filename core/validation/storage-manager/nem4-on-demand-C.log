@@ -1,0 +1,4 @@
+Persistence after guest power-off: PASS
+C Apps [Entry(name='profileApp', attr=16, size=44)]
+PC sync guest 2026-12-27 08:04:05 host 2026-12-27 08:04:05.877759
+Graceful guest power-off and host commit: PASS

@@ -1,0 +1,19 @@
+M9.13 runs with the owner's firmware (not included)
+
+Merge: first 120 M instructions, ITERUM_TIMING=cycles, equal to the M9.12 build
+  NEM-4 c04a82800924f1b9   RH-29 e86819ef050b7d73
+Idle skip on and off, 2.0e9 board ticks, NEM-4, measured
+  x1 2405ef3714f6236d      x3 827340ac2bc5c1e9
+tools/evidence_run.sh, measured: boot, setup, contact, switch off, warm boot
+  NEM-4 1e4dfa26fd34478f then 287bb5a293ec52c5
+  RH-29 3b8402d3a0a155fb then 8c650ad0e72be156
+Nokia logo, seconds of board time: RH-29 measured 4.35, cycles 4.27;
+  NEM-4 measured 3.50, cycles 3.12
+ITERUM_RADIO_DSP=1 with x3, restart at the home screen, back to x1: both boards
+  register again and keep the saved contact.
+MP3 of 440, 880 and 1320 Hz, NEM-4, both DSPs with their own programs: right
+  tones and lengths, no clicks.
+Windows build under Wine and Linux build, NEM-4 x3, 1.5e9 ticks
+  607c308df54e6899 on both
+Card mount smoke, both boards: 14 checks passed
+Not run: a retail game, AAC, a real Windows PC.

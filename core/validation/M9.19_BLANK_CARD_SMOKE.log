@@ -1,0 +1,10 @@
+/tmp/tmp.bDoy2n1F8C/card.img: 8 MiB, 1 KiB clusters, 0 of 16191 used
+PASS: 8 MiB exact-size FAT image, parsed by card tool
+/tmp/tmp.bDoy2n1F8C/card.img: 16 MiB, 1 KiB clusters, 0 of 32447 used
+PASS: 16 MiB exact-size FAT image, parsed by card tool
+/tmp/tmp.bDoy2n1F8C/card.img: 32 MiB, 1 KiB clusters, 0 of 32607 used
+PASS: 32 MiB exact-size FAT image, parsed by card tool
+/tmp/tmp.bDoy2n1F8C/card.img: 64 MiB, 2 KiB clusters, 0 of 32687 used
+PASS: 64 MiB exact-size FAT image, parsed by card tool
+/tmp/tmp.bDoy2n1F8C/card.img: 128 MiB, 4 KiB clusters, 0 of 32727 used
+PASS: 128 MiB exact-size FAT image, parsed by card tool

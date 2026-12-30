@@ -1,0 +1,5 @@
+Compared v0.20 and v0.21 core source directories:
+Only src/main.cpp changed and src/storage_bridge.hpp was added.
+Native MMC preset directory byte-identical.
+Original M9.10 automatic MMC identity implementation unchanged.
+Main ARM processor interpreter unchanged.

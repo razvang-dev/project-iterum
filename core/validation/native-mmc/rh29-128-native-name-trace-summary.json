@@ -1,0 +1,23 @@
+{
+  "command_counts": {
+    "0": 126,
+    "1": 63,
+    "2": 63,
+    "3": 3,
+    "9": 3,
+    "13": 89,
+    "7": 3,
+    "16": 3,
+    "17": 9,
+    "18": 16,
+    "12": 16,
+    "24": 1
+  },
+  "write_command_counts": {
+    "24": 1
+  },
+  "r1_error_counts": {},
+  "completed_erases": 0,
+  "first_command_tick": 505501168,
+  "last_command_tick": 20654256943
+}

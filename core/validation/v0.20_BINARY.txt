@@ -1,0 +1,2 @@
+Build: Linux x86-64, GCC C++17, OpenSSL-enabled MMC identity support
+bef54e0ea2546285db4ef88f6d7972222e2fbd7ab3483a4aecb46729f989738c  bin/iterum-linux-x86_64

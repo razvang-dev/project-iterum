@@ -1,0 +1,79 @@
+
+[nem4 cold]
+C: NOR ERASURES = 140
+PHONE PROFILE: <test-root>/profiles/nem4/0d20e3add0ce7efe/default.iflash
+RTC READ reg=0x00000024 bits=8 value=0x000000c0 tick=299210005
+RTC WRITE reg=0x00000024 bits=8 value=0x00000000 tick=349803020
+RTC time loaded hour=10 minute=24 tick=13104036036
+RTC READ reg=0x00000024 bits=8 value=0x00000000 tick=13416444391
+RTC WRITE reg=0x00000024 bits=8 value=0x000000c0 tick=13416448626
+RTC time loaded hour=10 minute=24 tick=14040078076
+RTC READ reg=0x00000024 bits=8 value=0x000000c0 tick=14352352115
+RTC time loaded hour=10 minute=25 tick=19344109956
+RTC READ reg=0x00000024 bits=8 value=0x000000c0 tick=19656360620
+POWER OFF: guest switched the phone off
+FLASH STATE saved: <test-root>/profiles/nem4/0d20e3add0ce7efe/default.iflash
+CLOCK STATE saved: <test-root>/profiles/nem4/0d20e3add0ce7efe/default.iflash.clock
+RTC READ reg=0x00000021 bits=8 value=0x00000000 tick=299214317
+RTC READ reg=0x00000031 bits=8 value=0x00000002 tick=299211885
+RTC READ reg=0x00000032 bits=8 value=0x00000000 tick=299212621
+RTC READ reg=0x00000033 bits=8 value=0x00000000 tick=299213445
+
+[nem4 warm]
+C: NOR ERASURES = 0
+PHONE PROFILE: <test-root>/profiles/nem4/0d20e3add0ce7efe/default.iflash
+FLASH STATE loaded: <test-root>/profiles/nem4/0d20e3add0ce7efe/default.iflash
+CLOCK STATE loaded: <test-root>/profiles/nem4/0d20e3add0ce7efe/default.iflash.clock (backup elapsed_ms=5428)
+RTC READ reg=0x00000024 bits=8 value=0x000000c0 tick=299210005
+FLASH STATE saved: <test-root>/profiles/nem4/0d20e3add0ce7efe/default.iflash
+CLOCK STATE saved: <test-root>/profiles/nem4/0d20e3add0ce7efe/default.iflash.clock
+RTC READ reg=0x00000021 bits=8 value=0x00000000 tick=299214317
+RTC READ reg=0x00000031 bits=8 value=0x00000030 tick=299211885
+RTC READ reg=0x00000032 bits=8 value=0x00000019 tick=299212621
+RTC READ reg=0x00000033 bits=8 value=0x0000000a tick=299213445
+
+[rh29 cold]
+C: NOR ERASURES = 142
+PHONE PROFILE: <test-root>/profiles/rh29/486c7eaa08396786/default.iflash
+RTC READ reg=0x00000024 bits=8 value=0x000000c0 tick=376430143
+RTC WRITE reg=0x00000024 bits=8 value=0x00000000 tick=432587420
+RTC time loaded hour=22 minute=24 tick=13104034832
+RTC READ reg=0x00000024 bits=8 value=0x00000000 tick=13416646716
+RTC WRITE reg=0x00000024 bits=8 value=0x000000c0 tick=13416649314
+RTC time loaded hour=22 minute=24 tick=14040075708
+RTC READ reg=0x00000024 bits=8 value=0x000000c0 tick=14352840487
+RTC time loaded hour=22 minute=25 tick=21424108196
+RTC READ reg=0x00000024 bits=8 value=0x000000c0 tick=21736764696
+POWER OFF: guest switched the phone off
+FLASH STATE saved: <test-root>/profiles/rh29/486c7eaa08396786/default.iflash
+CLOCK STATE saved: <test-root>/profiles/rh29/486c7eaa08396786/default.iflash.clock
+RTC READ reg=0x00000021 bits=8 value=0x00000000 tick=376434581
+RTC READ reg=0x00000031 bits=8 value=0x00000003 tick=376431889
+RTC READ reg=0x00000032 bits=8 value=0x00000000 tick=376432889
+RTC READ reg=0x00000033 bits=8 value=0x00000000 tick=376433713
+
+[rh29 warm]
+C: NOR ERASURES = 0
+PHONE PROFILE: <test-root>/profiles/rh29/486c7eaa08396786/default.iflash
+FLASH STATE loaded: <test-root>/profiles/rh29/486c7eaa08396786/default.iflash
+CLOCK STATE loaded: <test-root>/profiles/rh29/486c7eaa08396786/default.iflash.clock (backup elapsed_ms=5439)
+RTC READ reg=0x00000024 bits=8 value=0x000000c0 tick=376430143
+FLASH STATE saved: <test-root>/profiles/rh29/486c7eaa08396786/default.iflash
+CLOCK STATE saved: <test-root>/profiles/rh29/486c7eaa08396786/default.iflash.clock
+RTC READ reg=0x00000021 bits=8 value=0x00000000 tick=376434581
+RTC READ reg=0x00000031 bits=8 value=0x0000001d tick=376431889
+RTC READ reg=0x00000032 bits=8 value=0x00000019 tick=376432889
+RTC READ reg=0x00000033 bits=8 value=0x00000016 tick=376433713
+
+[overnight warm]
+C: NOR ERASURES = 0
+PHONE PROFILE: <test-root>/overnight/profiles/nem4/0d20e3add0ce7efe/default.iflash
+FLASH STATE loaded: <test-root>/overnight/profiles/nem4/0d20e3add0ce7efe/default.iflash
+CLOCK STATE loaded: <test-root>/overnight/profiles/nem4/0d20e3add0ce7efe/default.iflash.clock (backup elapsed_ms=86533931)
+RTC READ reg=0x00000024 bits=8 value=0x000000c0 tick=299210005
+FLASH STATE saved: <test-root>/overnight/profiles/nem4/0d20e3add0ce7efe/default.iflash
+CLOCK STATE saved: <test-root>/overnight/profiles/nem4/0d20e3add0ce7efe/default.iflash.clock
+RTC READ reg=0x00000021 bits=8 value=0x00000001 tick=299214317
+RTC READ reg=0x00000031 bits=8 value=0x00000039 tick=299211885
+RTC READ reg=0x00000032 bits=8 value=0x0000001b tick=299212621
+RTC READ reg=0x00000033 bits=8 value=0x0000000a tick=299213445

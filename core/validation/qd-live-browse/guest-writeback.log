@@ -1,0 +1,3 @@
+Guest wrote and verified E: data, host image still locked
+Safe removal after guest writes (True, False, True, True, False)
+PASS: guest-written data flushed to host image before opening Browse

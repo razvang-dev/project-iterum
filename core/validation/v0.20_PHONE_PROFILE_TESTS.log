@@ -1,0 +1,12 @@
+PASS default handset state and RTC persisted and reused
+PASS same decoded firmware after renaming selects same handset
+PASS board isolation
+PASS named independent virtual handset
+PASS disposable mode does not affect saved profiles
+PASS contradictory modes rejected
+PASS concurrent/stale profile lock refused
+PASS incompatible firmware state refused
+PASS firmware path collision refused
+PASS unsafe profile name refused
+PASS explicit legacy flash-state override
+11 phone profile checks passed

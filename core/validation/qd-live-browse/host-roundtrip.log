@@ -1,0 +1,7 @@
+/workspace/scratch/a10b2f777151/qdswap022/verify/test.img: 8 MiB, rh29 native Nokia-format capture, exact SHA-256 verified
+boot state (True, True, False, False)
+after native safe eject (True, False, True, True)
+host file imported [Entry(name='Images', attr=16, size=0), Entry(name='Sounds', attr=16, size=0), Entry(name='Others', attr=16, size=0), Entry(name='Videos', attr=16, size=0), Entry(name='System', attr=18, size=0), Entry(name='SAMPLE.TXT', attr=32, size=3080)]
+after live insertion (True, True, True, False)
+second safe removal (True, False, True, True)
+host edit retained after reinsert and second eject; no restart

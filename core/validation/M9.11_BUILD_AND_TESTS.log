@@ -1,0 +1,82 @@
+Successful native rebuild and new OC tests:
+mkdir -p build
+g++ -std=c++17 -O3 -Wall -Wextra -Werror -DITERUM_MMC_OPENSSL  tests/cpu_test.cpp src/firmware.cpp src/cpu.cpp src/board_bus.cpp src/display.cpp src/mdi.cpp src/provision.cpp src/bluetooth.cpp src/flash_state.cpp src/sim.cpp src/audio_dsp.cpp src/audio.cpp src/keypad.cpp src/memory_card.cpp src/ecp_identity.cpp src/mmc_identity.cpp src/mmc_recovery.cpp src/cell.cpp build/DisplayFilters.o build/synth.o build/dsp_cpu.o build/dsp_chip.o build/audio_dsp_core.o build/dsp_log.o -lm -pthread -lcrypto -o build/cpu_test
+./build/cpu_test
+HYPOTHESIS: mask-ROM leaf +CFE, return 1 (unverified)
+MDI: functional DSP peer registered
+MDI MCU->DSP: 12 7c 00 da 00 04 00 00 00 00
+PROVISION: erased media, volatile PMM format request 105
+PROVISION: erased media, volatile PMM format request 105
+FLASH STATE saved: /tmp/iterum_test_3330142378590.iflash
+FLASH STATE loaded: /tmp/iterum_test_3330142378590.iflash
+LPRF HCI 1005
+SIM: virtual card powered, IT CELL 001 01
+GUEST ABORT: MMU fault VA=0x10000000 FSR=0x00000005 PC=0x10000000 CPSR=0x000000d3 LR=0x00000000 retired=0
+GUEST ABORT: MMU fault VA=0x20000000 FSR=0x00000005 PC=0x10000000 CPSR=0x000000d3 LR=0x00000000 retired=0
+ADSP: released (functional peer)
+ADSP->MCU: 20 00 10 d0 00 03 04 01 40 00 74 d2
+MCU->ADSP: 20 78 00 82 00 0a 00 00 03 4b 00 03 00 00 01 42 22 fa
+ADSP->MCU: 20 00 78 7f 00 02 82 02 da 7f
+ADSP->MCU: 20 00 78 82 00 0a 00 00 03 ab 00 03 00 00 01 41 5a 61
+HYPOTHESIS: mask-ROM +CF6, 8 bytes left unchanged (unverified) lr=0x58004001
+HYPOTHESIS: mask-ROM +CF4, guest record of 40 bytes opened unchanged (unverified) lr=0x58004001
+CLOCK STATE loaded: /tmp/iterum_clock_3330650718769
+CARD removed
+CARD inserted
+CELL: 00101 accepts the location update
+SIM: virtual card powered, IT CELL 001 01
+ADSP: released (functional peer)
+ADSP->MCU: 20 00 10 d0 00 03 04 01 40 00 74 d2
+SIM: virtual card powered, IT CELL 001 01
+ADSP: released (functional peer)
+ADSP->MCU: 20 00 10 d0 00 03 04 01 40 00 74 d2
+SIM: virtual card powered, IT CELL 001 01
+ADSP: released (functional peer)
+ADSP->MCU: 20 00 10 d0 00 03 04 01 40 00 74 d2
+403 OC and expanded SDRAM checks passed
+701 checks passed
+./build/ecp_test
+CARD removed
+CARD inserted
+122 ECP and MMC identity checks passed
+
+Final packaged binary validation rerun:
+make: Nothing to be done for 'all'.
+./build/cpu_test
+HYPOTHESIS: mask-ROM leaf +CFE, return 1 (unverified)
+MDI: functional DSP peer registered
+MDI MCU->DSP: 12 7c 00 da 00 04 00 00 00 00
+PROVISION: erased media, volatile PMM format request 105
+PROVISION: erased media, volatile PMM format request 105
+FLASH STATE saved: /tmp/iterum_test_4178485456972.iflash
+FLASH STATE loaded: /tmp/iterum_test_4178485456972.iflash
+LPRF HCI 1005
+SIM: virtual card powered, IT CELL 001 01
+GUEST ABORT: MMU fault VA=0x10000000 FSR=0x00000005 PC=0x10000000 CPSR=0x000000d3 LR=0x00000000 retired=0
+GUEST ABORT: MMU fault VA=0x20000000 FSR=0x00000005 PC=0x10000000 CPSR=0x000000d3 LR=0x00000000 retired=0
+ADSP: released (functional peer)
+ADSP->MCU: 20 00 10 d0 00 03 04 01 40 00 74 d2
+MCU->ADSP: 20 78 00 82 00 0a 00 00 03 4b 00 03 00 00 01 42 22 fa
+ADSP->MCU: 20 00 78 7f 00 02 82 02 da 7f
+ADSP->MCU: 20 00 78 82 00 0a 00 00 03 ab 00 03 00 00 01 41 5a 61
+HYPOTHESIS: mask-ROM +CF6, 8 bytes left unchanged (unverified) lr=0x58004001
+HYPOTHESIS: mask-ROM +CF4, guest record of 40 bytes opened unchanged (unverified) lr=0x58004001
+CLOCK STATE loaded: /tmp/iterum_clock_4178894722459
+CARD removed
+CARD inserted
+CELL: 00101 accepts the location update
+SIM: virtual card powered, IT CELL 001 01
+ADSP: released (functional peer)
+ADSP->MCU: 20 00 10 d0 00 03 04 01 40 00 74 d2
+SIM: virtual card powered, IT CELL 001 01
+ADSP: released (functional peer)
+ADSP->MCU: 20 00 10 d0 00 03 04 01 40 00 74 d2
+SIM: virtual card powered, IT CELL 001 01
+ADSP: released (functional peer)
+ADSP->MCU: 20 00 10 d0 00 03 04 01 40 00 74 d2
+403 OC and expanded SDRAM checks passed
+701 checks passed
+./build/ecp_test
+CARD removed
+CARD inserted
+122 ECP and MMC identity checks passed

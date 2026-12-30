@@ -1,0 +1,11 @@
+Input files retained byte-for-byte: 49
+Input files changed (only CID integration/build/docs):
+src/memory_card.cpp
+src/memory_card.hpp
+src/main.cpp
+Makefile
+README.md
+tools/synth_card_id.py
+CHANGELOG.md
+Input files removed: none
+Retained blank card generator and FPS mark command.

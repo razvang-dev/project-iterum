@@ -1,0 +1,8 @@
+/workspace/scratch/a10b2f777151/qdswap022/native/edited.img: 8 MiB, rh29 native Nokia-format capture, exact SHA-256 verified
+started stock QD, before edit (True, True, False, False, False)
+safe eject (True, False, True, True, False)
+reinserted same session (True, True, True, False, False)
+newly imported app starts from reinserted card True
+native RFs E listing [Entry(name='Images', attr=16, size=0), Entry(name='NewFile.bin', attr=32, size=5600), Entry(name='Others', attr=16, size=0), Entry(name='Sounds', attr=16, size=0), Entry(name='System', attr=18, size=0), Entry(name='Videos', attr=16, size=0)]
+PASS: native RFs read of newly pasted bytes without restart
+C apps [Entry(name='profileApp', attr=16, size=44)]

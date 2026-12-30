@@ -1,0 +1,2 @@
+#include <apcaptionfile.rh>
+RESOURCE CAPTION_DATA { caption="IterumStorage"; shortcaption="IterumStorage"; }
